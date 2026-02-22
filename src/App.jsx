@@ -20,6 +20,7 @@ function App() {
       <div className="card">
         <button onClick={() => setCount((count) => count + 1)}>
           count is {count}
+        <h2>Hola Mundo ... Mi nombre es Maria Dominguez</h2>
         </button>
         <p>
           Edit <code>src/App.jsx</code> and save to test HMR
